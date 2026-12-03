@@ -51,11 +51,21 @@ void swap_values() {
     (void)b;
 }
 
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
+void count_down() {
+    int acc = 0;
+    for (int i = 8; i > 0; --i) acc += i;
+    (void)acc;
+}
+
 extern "C" int misty_ripple();
-extern "C" void swift_compass();
-extern "C" void amber_cove();
-extern "C" void gentle_vale();
-extern "C" void lunar_orbit();
+extern "C" void mellow_haven();
+extern "C" void still_thorn();
 
 int main() {
     count_spaces();
@@ -64,9 +74,9 @@ int main() {
     parity_count();
     shift_right();
     swap_values();
-    swift_compass();
-    amber_cove();
-    gentle_vale();
-    lunar_orbit();
+    max_of_two();
+    count_down();
+    mellow_haven();
+    still_thorn();
     return misty_ripple();
 }
