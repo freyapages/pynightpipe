@@ -36,16 +36,37 @@ void parity_count() {
     (void)odds;
 }
 
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
+void swap_values() {
+    int a = 5, b = 11;
+    int tmp = a;
+    a = b;
+    b = tmp;
+    (void)a;
+    (void)b;
+}
+
 extern "C" int misty_ripple();
-extern "C" void lunar_bridge();
-extern "C" void lunar_signal();
+extern "C" void swift_compass();
+extern "C" void amber_cove();
+extern "C" void gentle_vale();
+extern "C" void lunar_orbit();
 
 int main() {
     count_spaces();
     digit_sum();
     factorial_sum();
     parity_count();
-    lunar_bridge();
-    lunar_signal();
+    shift_right();
+    swap_values();
+    swift_compass();
+    amber_cove();
+    gentle_vale();
+    lunar_orbit();
     return misty_ripple();
 }
